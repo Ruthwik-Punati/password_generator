@@ -46,7 +46,13 @@ const usePasswordGenerator = () => {
         }
       }
 
-      if (parts % (i + 1) === 0) currentChecked++;
+      // if (parts % (i + 1) === 0) currentChecked++;
+
+      if (currentChecked === checked.length - 1) {
+        currentChecked = 0;
+      } else {
+        currentChecked++;
+      }
     }
 
     setPassword(password.join(""));
